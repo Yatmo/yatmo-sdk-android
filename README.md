@@ -30,7 +30,7 @@ dependencyResolutionManagement {
 
 // app/build.gradle.kts
 dependencies {
-    implementation("com.github.Yatmo:yatmo-sdk-android:v1.0.0")
+    implementation("com.github.Yatmo:yatmo-sdk-android:v1.0.2")
 }
 ```
 
@@ -82,4 +82,4 @@ then `./gradlew :example:assembleDebug`.
 
 ## Licence
 
-The SDK is released under the [MIT licence](LICENSE). Using the Yatmo API requires a licence key: https://yatmo.com
+The SDK is released under the [MIT licence](LICENSE). Using the Yatmo API requires a licence key: https://yatmo.com. See what it adds to a listing app: [real estate mobile SDK](https://yatmo.com/real-estate-mobile-sdk).

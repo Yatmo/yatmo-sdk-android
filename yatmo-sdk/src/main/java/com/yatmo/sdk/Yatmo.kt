@@ -5,12 +5,12 @@ import org.maplibre.android.MapLibre
 
 /** Countries served by the Yatmo API. The name is the subdomain: `https://{country}.yatmo.com/`. */
 enum class Country {
-    BE, FR, NL, LU, CH, DE, IT, ES, PT, IE, UK, AT, CA, GR, MA, AU, HR, MT, SI, RS, CY, BA, ME, BG, AL
+    BE, FR, NL, LU, CH, DE, IT, ES, PT, IE, UK, AT, CA, GR, MA, AU, HR, MT, SI, RS, CY, BA, ME, BG, AL, TN, NO
 }
 
 /** Languages accepted by the `language` parameter of the API. */
 enum class Language {
-    EN, FR, NL, DE, IT, ES, PT, CA, ZH, HI, AR, RU, JA, EL, HR, MT, SL, SR, TR, BS, SQ, BG, CNR
+    EN, FR, NL, DE, IT, ES, PT, CA, ZH, HI, AR, RU, JA, EL, HR, MT, SL, SR, TR, BS, SQ, BG, NO, CNR
 }
 
 /** The seven map styles of the web plugin. [id] is the style id used by the plugin. */
